@@ -197,11 +197,11 @@
   },
   "ME19B172": {
     "name": "서귀포시 교통행정과(공영버스 차고지)",
-    "available": 0
+    "available": 1
   },
   "ME19B173": {
     "name": "국민건강보험공단 서귀포지사",
-    "available": 0
+    "available": 1
   },
   "ME19B174": {
     "name": "용담1동주민센터",
@@ -261,7 +261,7 @@
   },
   "ME19B404": {
     "name": "월드컵경기장",
-    "available": 3
+    "available": 4
   },
   "ME19B405": {
     "name": "제주4.3평화재단 공원",
@@ -389,7 +389,7 @@
   },
   "ME20B416": {
     "name": "제주특별자치도 농업기술원",
-    "available": 3
+    "available": 4
   },
   "ME20B417": {
     "name": "돈내코유원지 주차장",
@@ -457,7 +457,7 @@
   },
   "ME21D060": {
     "name": "성산읍사무소",
-    "available": 0
+    "available": 1
   },
   "ME21D061": {
     "name": "표선면사무소",
@@ -497,7 +497,7 @@
   },
   "ME21D070": {
     "name": "서귀포예술의전당",
-    "available": 1
+    "available": 0
   },
   "ME21D071": {
     "name": "동부소방서",
@@ -637,7 +637,7 @@
   },
   "ME21D106": {
     "name": "설문대여성문화센터",
-    "available": 0
+    "available": 1
   },
   "ME21D107": {
     "name": "봉개동 주민센터",
@@ -649,7 +649,7 @@
   },
   "ME21D109": {
     "name": "자치경찰단",
-    "available": 0
+    "available": 1
   },
   "ME21D110": {
     "name": "환경성질환예방관리센터",
@@ -665,7 +665,7 @@
   },
   "ME21D113": {
     "name": "신천지아파트",
-    "available": 0
+    "available": 1
   },
   "ME21X008": {
     "name": "서귀포천지연폭포",
@@ -689,7 +689,7 @@
   },
   "ME22B336": {
     "name": "남원중앙동공영주차장",
-    "available": 1
+    "available": 0
   },
   "ME22C1F6": {
     "name": "남원중앙동공영주차장",
@@ -717,7 +717,7 @@
   },
   "ME22C1G2": {
     "name": "외도구획정리지구1 공영주차장",
-    "available": 0
+    "available": 1
   },
   "ME22C1G3": {
     "name": "아라지구2 공영주차장",
@@ -745,11 +745,11 @@
   },
   "ME22D156": {
     "name": "아라지구 공영주차장",
-    "available": 0
+    "available": 1
   },
   "ME22D161": {
     "name": "초남 공영주차장",
-    "available": 0
+    "available": 1
   },
   "ME22D162": {
     "name": "평대리 공영주차장",
@@ -765,19 +765,19 @@
   },
   "ME22D1H1": {
     "name": "대정파출소",
-    "available": 0
+    "available": 1
   },
   "ME22D219": {
     "name": "사라봉다목적체육관",
-    "available": 1
+    "available": 2
   },
   "ME22D235": {
     "name": "한샘어린이집 맞은편 공영주차장",
-    "available": 1
+    "available": 2
   },
   "ME22D401": {
     "name": "제주종합경기장 실내수영장",
-    "available": 2
+    "available": 4
   },
   "ME25C181": {
     "name": "제일강정 푸른꿈공원",
@@ -821,7 +821,7 @@
   },
   "AH000059": {
     "name": "제주 맥시멈 스포츠&amp;웰니스",
-    "available": 3
+    "available": 4
   },
   "AH000068": {
     "name": "제주 헤리스가든",
@@ -829,7 +829,7 @@
   },
   "AH000117": {
     "name": "제주 도련2차영도갤럭시타운",
-    "available": 9
+    "available": 10
   },
   "AH000118": {
     "name": "제주 세화리 2924 카페",
@@ -877,11 +877,11 @@
   },
   "BE241044": {
     "name": "워터 제주 북촌리사무소",
-    "available": 1
+    "available": 2
   },
   "BE241046": {
     "name": "워터 제주 하도리문화복지회관",
-    "available": 0
+    "available": 2
   },
   "BE241054": {
     "name": "워터 유니클로 제주이도",
@@ -901,7 +901,7 @@
   },
   "BE241063": {
     "name": "워터 버거킹 제주애월DT",
-    "available": 4
+    "available": 6
   },
   "BE250111": {
     "name": "워터 제주 애월읍사무소",
@@ -973,7 +973,7 @@
   },
   "BT000013": {
     "name": "제주다와풀빌라",
-    "available": 2
+    "available": 0
   },
   "BT000014": {
     "name": "스놉부티쿠스테이",
@@ -1013,11 +1013,11 @@
   },
   "BT000029": {
     "name": "장촌한우마을",
-    "available": 2
+    "available": 0
   },
   "BT000031": {
     "name": "제주코",
-    "available": 2
+    "available": 0
   },
   "BT000032": {
     "name": "만복흑돼지",
@@ -1057,11 +1057,11 @@
   },
   "BT000054": {
     "name": "JDC 리슈빌",
-    "available": 7
+    "available": 12
   },
   "BT000056": {
     "name": "JDC 행복주택",
-    "available": 8
+    "available": 12
   },
   "BT000061": {
     "name": "한림항공",
@@ -1081,7 +1081,7 @@
   },
   "BT000069": {
     "name": "EGON 카페",
-    "available": 2
+    "available": 0
   },
   "BT000070": {
     "name": "나모나모카페",
@@ -1125,11 +1125,11 @@
   },
   "BT100004": {
     "name": "히든힐호텔",
-    "available": 2
+    "available": 0
   },
   "BT100006": {
     "name": "애월닻밭",
-    "available": 1
+    "available": 0
   },
   "BT100008": {
     "name": "일도수선화아파트",
@@ -1137,19 +1137,19 @@
   },
   "BT100009": {
     "name": "해돋이힐링센터",
-    "available": 2
+    "available": 0
   },
   "BT100010": {
     "name": "제주제일고등학교",
-    "available": 1
+    "available": 0
   },
   "BT100011": {
     "name": "제주고등학교",
-    "available": 1
+    "available": 0
   },
   "BT100013": {
     "name": "주식회사강율",
-    "available": 2
+    "available": 0
   },
   "CHB00016": {
     "name": "만다리노카페",
@@ -1357,7 +1357,7 @@
   },
   "CI0O0035": {
     "name": "카페온다",
-    "available": 1
+    "available": 0
   },
   "CI0O0036": {
     "name": "타이어포레스트",
@@ -1377,7 +1377,7 @@
   },
   "CI0O003C": {
     "name": "사계자리",
-    "available": 1
+    "available": 0
   },
   "CI0O003D": {
     "name": "고래수",
@@ -1489,7 +1489,7 @@
   },
   "CU640004": {
     "name": "제주 장애인복지회관",
-    "available": 0
+    "available": 1
   },
   "CU640005": {
     "name": "금등청화펜션",
@@ -1529,7 +1529,7 @@
   },
   "CV000158": {
     "name": "신광아파트",
-    "available": 0
+    "available": 1
   },
   "CV000159": {
     "name": "아라2차미다움",
@@ -1585,7 +1585,7 @@
   },
   "CV000371": {
     "name": "아이고운힐에이",
-    "available": 1
+    "available": 0
   },
   "CV000417": {
     "name": "(유)다올-중문썬라이즈",
@@ -1597,11 +1597,11 @@
   },
   "CV000451": {
     "name": "라메르빌",
-    "available": 1
+    "available": 2
   },
   "CV000521": {
     "name": "민형파인즈",
-    "available": 1
+    "available": 2
   },
   "CV000635": {
     "name": "애월연어",
@@ -1609,7 +1609,7 @@
   },
   "CV000636": {
     "name": "제주앤성산아파트",
-    "available": 2
+    "available": 1
   },
   "CV000653": {
     "name": "마이카",
@@ -1621,7 +1621,7 @@
   },
   "CV000664": {
     "name": "제주해양수산관리단",
-    "available": 1
+    "available": 3
   },
   "CV000672": {
     "name": "여울목펜션",
@@ -1641,7 +1641,7 @@
   },
   "CV000748": {
     "name": "뜨레모아7차빌라",
-    "available": 1
+    "available": 2
   },
   "CV000836": {
     "name": "CU편의점 서귀덕수점",
@@ -1673,7 +1673,7 @@
   },
   "CV000968": {
     "name": "이도노브힐 2차",
-    "available": 0
+    "available": 1
   },
   "CV000969": {
     "name": "이도노브힐 3차",
@@ -1749,7 +1749,7 @@
   },
   "CV001326": {
     "name": "남주아파트",
-    "available": 1
+    "available": 0
   },
   "CV001327": {
     "name": "비슬휴림",
@@ -1757,7 +1757,7 @@
   },
   "CV001328": {
     "name": "일우한란아파트",
-    "available": 1
+    "available": 2
   },
   "CV001329": {
     "name": "헤르지아하임7차",
@@ -1765,7 +1765,7 @@
   },
   "CV001332": {
     "name": "오렌지연립주택",
-    "available": 0
+    "available": 1
   },
   "CV001348": {
     "name": "포시즌프렌즈스크린 용담오라점",
@@ -1773,7 +1773,7 @@
   },
   "CV001363": {
     "name": "아뜨리움 화북",
-    "available": 1
+    "available": 2
   },
   "CV001479": {
     "name": "로봇스퀘어",
@@ -1789,7 +1789,7 @@
   },
   "CV001572": {
     "name": "한국도로교통공단 제주교통방송",
-    "available": 0
+    "available": 2
   },
   "CV001577": {
     "name": "노바운더리제주",
@@ -1801,7 +1801,7 @@
   },
   "CV001630": {
     "name": "천우모빌리티 제주",
-    "available": 9
+    "available": 8
   },
   "CV001641": {
     "name": "호텔하루시다",
@@ -1809,7 +1809,7 @@
   },
   "CV001662": {
     "name": "엘림피렌체3차아파트",
-    "available": 1
+    "available": 2
   },
   "CV001685": {
     "name": "산방산호텔",
@@ -1861,7 +1861,7 @@
   },
   "CV002721": {
     "name": "노형탐라빌아파트",
-    "available": 0
+    "available": 2
   },
   "CV002754": {
     "name": "상지에버그린빌아파트",
@@ -1925,7 +1925,7 @@
   },
   "CV004768": {
     "name": "다담빌리지",
-    "available": 0
+    "available": 2
   },
   "CV004781": {
     "name": "특별한 렌트카",
