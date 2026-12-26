@@ -137,11 +137,11 @@
   },
   "ME18A277": {
     "name": "애월읍사무소",
-    "available": 2
+    "available": 1
   },
   "ME18A278": {
     "name": "한국교통안전공단제주자동차검사소",
-    "available": 2
+    "available": 1
   },
   "ME18A279": {
     "name": "제주도립미술관",
@@ -177,7 +177,7 @@
   },
   "ME18A309": {
     "name": "제스코마트",
-    "available": 3
+    "available": 2
   },
   "ME18A404": {
     "name": "신화역사공원 조성사업",
@@ -429,11 +429,11 @@
   },
   "ME21B317": {
     "name": "제주동부경찰서",
-    "available": 2
+    "available": 3
   },
   "ME21B318": {
     "name": "서귀포경찰서",
-    "available": 3
+    "available": 2
   },
   "ME21B409": {
     "name": "돌문화공원관리소",
@@ -481,7 +481,7 @@
   },
   "ME21D066": {
     "name": "제주월드컵경기장",
-    "available": 0
+    "available": 1
   },
   "ME21D067": {
     "name": "무릉문화의집",
@@ -557,7 +557,7 @@
   },
   "ME21D085": {
     "name": "한라도서관",
-    "available": 0
+    "available": 1
   },
   "ME21D086": {
     "name": "거문오름",
@@ -641,7 +641,7 @@
   },
   "ME21D107": {
     "name": "봉개동 주민센터",
-    "available": 0
+    "available": 1
   },
   "ME21D108": {
     "name": "추자면사무소",
@@ -821,7 +821,7 @@
   },
   "AH000059": {
     "name": "제주 맥시멈 스포츠&amp;웰니스",
-    "available": 3
+    "available": 4
   },
   "AH000068": {
     "name": "제주 헤리스가든",
@@ -893,7 +893,7 @@
   },
   "BE241057": {
     "name": "워터 버거킹 제주함덕DT",
-    "available": 2
+    "available": 1
   },
   "BE241058": {
     "name": "워터 버거킹 제주화북DT",
@@ -949,7 +949,7 @@
   },
   "BNBN0066": {
     "name": "제주 서귀포 용산유스호스텔",
-    "available": 1
+    "available": 2
   },
   "BNJA0301": {
     "name": "제주 의료서비스센터",
@@ -1057,15 +1057,15 @@
   },
   "BT000054": {
     "name": "JDC 리슈빌",
-    "available": 13
+    "available": 16
   },
   "BT000056": {
     "name": "JDC 행복주택",
-    "available": 9
+    "available": 10
   },
   "BT000061": {
     "name": "한림항공",
-    "available": 0
+    "available": 1
   },
   "BT000064": {
     "name": "성미가든",
@@ -1357,7 +1357,7 @@
   },
   "CI0O0035": {
     "name": "카페온다",
-    "available": 1
+    "available": 0
   },
   "CI0O0036": {
     "name": "타이어포레스트",
@@ -1529,7 +1529,7 @@
   },
   "CV000158": {
     "name": "신광아파트",
-    "available": 0
+    "available": 1
   },
   "CV000159": {
     "name": "아라2차미다움",
@@ -1569,11 +1569,11 @@
   },
   "CV000342": {
     "name": "뜨레모아7차빌라",
-    "available": 1
+    "available": 2
   },
   "CV000344": {
     "name": "포르쉐 데스티네이션 제주항공우주호텔",
-    "available": 6
+    "available": 7
   },
   "CV000353": {
     "name": "(유)다올-썬라이즈호텔 섭지코지점",
@@ -1581,7 +1581,7 @@
   },
   "CV000358": {
     "name": "(유)다올-성산썬라이즈호텔",
-    "available": 1
+    "available": 2
   },
   "CV000371": {
     "name": "아이고운힐에이",
@@ -1593,7 +1593,7 @@
   },
   "CV000424": {
     "name": "노형리츠하임 테라스파크",
-    "available": 3
+    "available": 2
   },
   "CV000451": {
     "name": "라메르빌",
@@ -1633,7 +1633,7 @@
   },
   "CV000704": {
     "name": "아라마루자치회",
-    "available": 1
+    "available": 3
   },
   "CV000707": {
     "name": "제주도수퍼마켓협동조합물류센터",
@@ -1701,7 +1701,7 @@
   },
   "CV001146": {
     "name": "석부작박물관(숨도)",
-    "available": 2
+    "available": 3
   },
   "CV001147": {
     "name": "파더스가든",
@@ -1753,7 +1753,7 @@
   },
   "CV001327": {
     "name": "비슬휴림",
-    "available": 2
+    "available": 1
   },
   "CV001328": {
     "name": "일우한란아파트",
@@ -1773,7 +1773,7 @@
   },
   "CV001363": {
     "name": "아뜨리움 화북",
-    "available": 1
+    "available": 2
   },
   "CV001479": {
     "name": "로봇스퀘어",
@@ -1797,11 +1797,11 @@
   },
   "CV001599": {
     "name": "목장카페 밭디",
-    "available": 3
+    "available": 4
   },
   "CV001630": {
     "name": "천우모빌리티 제주",
-    "available": 8
+    "available": 9
   },
   "CV001641": {
     "name": "호텔하루시다",
@@ -1845,7 +1845,7 @@
   },
   "CV002589": {
     "name": "금호제주리조트",
-    "available": 5
+    "available": 6
   },
   "CV002661": {
     "name": "평대전복",
@@ -1921,7 +1921,7 @@
   },
   "CV004597": {
     "name": "서홍공영주차장",
-    "available": 13
+    "available": 14
   },
   "CV004768": {
     "name": "다담빌리지",
